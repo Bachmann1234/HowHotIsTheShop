@@ -5915,7 +5915,8 @@
     "temp": 66
   },
   "12-28-2026": {
-    "humidity": 40,
+    "humidity": 47,
+    "outside_temp": 50,
     "temp": 64
   },
   "12-29-2023": {
@@ -5932,6 +5933,10 @@
     "humidity": 35,
     "outside_temp": 46,
     "temp": 66
+  },
+  "12-29-2026": {
+    "humidity": 47,
+    "temp": 64
   },
   "12-30-2022": {
     "humidity": 39,
